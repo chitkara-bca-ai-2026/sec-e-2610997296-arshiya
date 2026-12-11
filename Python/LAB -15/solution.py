@@ -1,7 +1,7 @@
 students = {
     "101": {"Name": "Aman", "Branch": "BCA AI", "Semester": "1", "Marks": [85, 90, 78]},
     "102": {"Name": "Riya", "Branch": "BCA AI", "Semester": "1", "Marks": [92, 88, 95]},
-    "103": {"Name": "Karan", "Branch": "BCA AI", "Semester": "1", "Marks": [74, 80, 82]}
+    "103": {"Name": "Karan", "Branch": "BCA AI", "Semester": "1", "Marks": [74, 80, 82]},
 }
 
 while True:
@@ -19,10 +19,13 @@ while True:
     if choice == "1":
         print("\n--- Enrolled Student Records ---")
         for roll, student in students.items():
-            print("Roll No:", roll, "| Name:", student["Name"],
-                  "| Branch:", student["Branch"],
-                  "| Semester:", student["Semester"],
-                  "| Marks:", student["Marks"])
+            print(
+                "Roll No:", roll,
+                "| Name:", student["Name"],
+                "| Branch:", student["Branch"],
+                "| Semester:", student["Semester"],
+                "| Marks:", student["Marks"],
+            )
         print("Total Enrolled Students:", len(students))
 
     elif choice == "2":
@@ -50,14 +53,19 @@ while True:
 
             marks = []
             for i in range(3):
-                mark = int(input("Enter marks for Subject " + str(i + 1) + ": "))
-                marks.append(mark)
+                while True:
+                    mark = int(input("Enter marks for Subject " + str(i + 1) + ": "))
+                    if 0 <= mark <= 100:
+                        marks.append(mark)
+                        break
+                    else:
+                        print("Invalid marks! Enter marks between 0 and 100.")
 
             students[roll] = {
                 "Name": name,
                 "Branch": branch,
                 "Semester": semester,
-                "Marks": marks
+                "Marks": marks,
             }
 
             print("Student registered successfully.")
