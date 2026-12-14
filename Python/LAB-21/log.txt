@@ -1,0 +1,17 @@
+### My Thinking Process
+
+First, I understood the requirements of the Daily Log Book program and decided to divide the program into different functions. Maine entries add karne aur saved entries display karne ke liye separate functions banane ka socha.
+I created two functions, `add_entry()` and `show_log()`. Isse code simple aur organized raha.
+I planned to use a menu with three options and a `while` loop so that the program keeps running until the user selects Exit.
+I decided to use a text file named `daily_log.txt` to store daily activities and experiences permanently.
+New entries save karne ke liye I used append mode (`"a"`), so that previous entries are not deleted. Saved entries display karne ke liye I used read mode (`"r"`).
+I also planned to use `os.path.exists()` to check whether the file exists or not. Isse file available na hone par error avoid karna easy ho gaya.
+Finally, I used `readlines()` to read all entries, `len()` to count the total entries and a `for` loop to display them with serial numbers. Maine all three menu options test karne ka bhi plan banaya.
+
+### Errors I Made While Writing the Code
+
+I initially needed to handle the situation when the `daily_log.txt` file does not exist, so I used `os.path.exists()` to check whether the file is available.
+I also needed to handle an empty file, so I added a condition using `len(lines) == 0` to display a message when there are no entries.
+While displaying the entries, I made sure to use `strip()` to remove extra newline characters from each line.
+I also checked the indentation and menu conditions to make sure that every option works properly.
+Finally, I tested adding new entries, displaying saved entries and exiting the program to make sure everything works correctly.

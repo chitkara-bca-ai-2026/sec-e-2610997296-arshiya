@@ -1,0 +1,19 @@
+### My Thinking Process
+
+First, I understood the requirements of the Image Data Processing program and decided to use the NumPy library to create and manipulate a 4×4 pixel grid.
+I imported NumPy using `import numpy as np` so that I could perform different array operations easily.
+I used `np.arange(10, 170, 10)` to generate pixel values and `reshape(4, 4)` to convert them into a 4×4 matrix. After creating the image array, I displayed its shape and number of dimensions using `shape` and `ndim`.
+For pixel indexing, I used positive and negative indexing to access the top-left and bottom-right pixels. I also planned to take row and column indexes from the user to display a specific pixel value.
+For slicing and cropping, I used `img[:, col_idx]` to extract a complete column and `img[0:2, 0:2].copy()` to create a separate 2×2 cropped region from the top-left corner.
+I then accepted a brightness value from the user and added it to every pixel of the cropped region using `crop + brightness`. I used `copy()` so that changes in the cropped region would not affect the original image.
+For reshaping and orientation, I used `reshape(2, 8)` to convert the original 4×4 image into a 2×8 array. I also used `.T` to transpose the image and `flatten()` to convert the 2D array into a 1D array.
+Finally, I displayed the flattened array and its shape to understand how image data can be represented in different dimensions. Maine all operations test karne ka bhi plan banaya.
+
+### Errors I Made While Writing the Code
+
+Initially, I needed to understand how to generate pixel values and convert them into a 4×4 matrix, so I used `np.arange()` with `reshape(4, 4)
+I also needed to understand positive and negative indexing, so I used `[0, 0]` for the top-left pixel and `[-1, -1]` for the bottom-right pixel.
+While extracting a complete column, I learned to use slicing with `img[:, col_idx]`, where the colon represents all rows.
+I also needed to make sure that brightness changes did not affect the original image, so I used `.copy()` while creating the cropped region.
+While reshaping the image, I made sure that the total number of elements remained the same. This is why I used `reshape(2, 8)` instead of changing the total number of elements.
+Finally, I checked the indexing, slicing, cropping, brightness adjustment, transposition and flattening operations to make sure that the program works correctly.

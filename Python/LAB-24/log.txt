@@ -1,0 +1,17 @@
+### My Thinking Process
+
+First, I understood the requirements of the program and decided to use a CSV file named `students_data.csv` to store student information like Roll Number, Name, Subject and Marks.
+I planned to use a `while` loop with three menu options: All Students, Marks > 50 and Exit, so that the program keeps running until the user exits.
+I used the `csv` module to read student records from the CSV file. I decided to use `csv.DictReader()` because it allows me to access student details using column names instead of numerical indexes.
+For displaying all students, I used `list()` to store all records in a list and a `for` loop to display each student's Roll Number, Name, Subject and Marks.
+For displaying students who scored more than 50 marks, I used another `for` loop and an `if` condition. I converted the marks into an integer using `int()` and checked whether the marks were greater than 50.
+I also used a `count` variable to calculate the total number of students who scored more than 50 marks.
+Finally, I tested all menu options to make sure that all student records are displayed correctly, students scoring more than 50 are filtered properly and the Exit option works.
+
+### Errors I Made While Writing the Code
+
+Initially, I needed to understand how to read data from a CSV file, so I used the `csv` module and `csv.DictReader()` to access records using column names.
+I also needed to use the correct column names, such as `"Roll No"`, `"Name"`, `"Subject"` and `"Marks"`, otherwise the program would give a key error.
+While checking marks, I made sure to convert the marks from string into integer using `int()` so that numerical comparison works correctly.
+I also maintained a separate `count` variable and updated it using `count += 1` whenever a student's marks were greater than 50.
+Finally, I checked the indentation, CSV column names, loop conditions and menu options to make sure that the program works correctly.

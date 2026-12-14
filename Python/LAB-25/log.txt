@@ -1,0 +1,20 @@
+### My Thinking Process
+
+First, I understood the requirements of the Scientific Data Processing program and decided to use the NumPy library to perform operations on experimental readings.
+I imported NumPy using `import numpy as np` so that I could easily create and process arrays
+I planned to take the number of experimental readings from the user and use a list comprehension with `range()` to accept multiple readings. I converted each input into a float so that decimal values could also be entered.
+I used `np.array()` to convert the collected readings into a NumPy array.
+After creating the array, I decided to display its important properties using `shape`, `size`, `dtype` and `ndim`. Isse mujhe array ke structure aur data type ke baare mein information mil gayi.
+I also used `np.zeros(n)` to create an array of zeros having the same number of elements as the original array.
+For adjusting the readings, I accepted an adjustment value from the user and added it to every element of the original array using `data + adjustment`.
+Similarly, I accepted a scaling value and multiplied it with every element using `data * scaling_value`. NumPy made these operations easy without using separate loops.
+Finally, I tested the program with different experimental readings, adjustment values and scaling values to make sure that all calculations and array properties were displayed correctly.
+
+### Errors I Made While Writing the Code
+
+Initially, I needed to convert the user inputs into numerical values, so I used `int()` for the number of readings and `float()` for experimental readings.
+I also needed to make sure that all readings were stored in a NumPy array, so I used `np.array()` with list comprehension.
+While displaying array information, I learned to use the correct NumPy attributes like `shape`, `size`, `dtype` and `ndim`.
+I also had to understand the difference between `np.zeros(n)` and the original data array. The zeros function creates a new array containing only zeros.
+While performing adjustment and scaling operations, I used the original array separately so that both calculations work independently.
+Finally, I checked the input statements, variable names and NumPy operations by testing different values to make sure that the program works correctly.

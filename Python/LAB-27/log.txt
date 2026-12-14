@@ -1,0 +1,20 @@
+### My Thinking Process
+
+First, I understood the requirements of the Data Analysis & Variation Tool and decided to use the NumPy library to perform statistical calculations on a set of numerical values.
+I imported NumPy using `import numpy as np` so that I could easily perform mathematical and statistical operations.
+I planned to ask the user how many values they wanted to analyze and used a `for` loop with `range()` to accept each value. I used a list named `values` to store all the entered values and converted them into float using `float()`.
+After collecting the values, I used `np.array()` to convert the list into a NumPy array.
+I used `np.mean()` to calculate the average, `np.var()` to calculate variance and `np.std()` to calculate standard deviation.
+I also used `np.sum()`, `np.min()` and `np.max()` to calculate the total, minimum and maximum values in the dataset.
+For finding values greater than the average, I used conditional filtering with `arr[arr > mean_val]`. Isse mujhe sirf wahi values mil gayi jo mean se greater thi.
+I also planned to use an `if-else` condition to display a spread insight. If the standard deviation is greater than 10, the program displays high variation; otherwise, it displays low variation.
+Finally, I used formatted output with `.2f` to display statistical results up to two decimal places and tested the program with different numerical values.
+
+### Errors I Made While Writing the Code
+
+Initially, I needed to store multiple numerical inputs, so I created an empty list and used `append()` to add each entered value.
+I also needed to convert the list into a NumPy array before performing statistical calculations, so I used `np.array()`.
+While calculating statistical measures, I made sure to use the correct NumPy functions like `np.mean()`, `np.var()` and `np.std()`.
+I also needed to understand how to filter values greater than the mean, so I used `arr[arr > mean_val]` instead of checking each value separately.
+While displaying the results, I used `.2f` to make the output easier to read by limiting decimal places to two.
+Finally, I checked the variable names, indentation, statistical functions and conditional statements by testing different values to make sure the program works correctly.

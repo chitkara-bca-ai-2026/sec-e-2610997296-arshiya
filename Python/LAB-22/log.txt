@@ -1,0 +1,18 @@
+### My Thinking Process
+
+First, I understood the requirements of the program and decided to create a text file named `report.txt` to store the annual technology and AI progress report.
+I used `os.path.exists()` to check whether the file already exists. If the file does not exist, I planned to create it using write mode (`"w"`) and add some report information.
+I planned to use a `while` loop with three menu options: Search Keyword, View Document, and Exit, so that the program keeps running until the user exits.
+For reading the report, I used read mode (`"r"`) and `readlines()` to store all the lines in a list.
+For keyword searching, I used the `lower()` method to make the search case-insensitive. I also used `count()` to find how many times the keyword appears in each line.
+I used a `for` loop and `range()` to check every line of the report. If the keyword is found, the program displays the line number, occurrence count and matching line.
+For viewing the document, I used another `for` loop to display all lines with their serial numbers.
+Finally, I tested all three menu options to make sure that keyword searching, document viewing and exiting work properly.
+
+### Errors I Made While Writing the Code
+
+Initially, I needed to make sure that the report file was created only when it did not already exist, so I used `os.path.exists()` to avoid overwriting the existing report.
+I also needed to handle uppercase and lowercase keywords, so I used `lower()` for both the user input and report lines.
+While searching for keywords, I had to make sure that all occurrences were counted, so I used the `count()` method and added the result to the `total` variable.
+I also used `strip()` to remove extra newline characters while displaying the report.
+Finally, I checked the indentation, loop conditions and menu options by testing different keywords and all three choices to make sure the program works correctly.

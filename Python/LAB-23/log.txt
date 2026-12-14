@@ -1,0 +1,20 @@
+### My Thinking Process
+
+First, I understood the requirements of the Student Marks Ledger program and decided to divide the program into different functions. Maine file setup, student marks add karne aur records display karne ke liye separate functions banane ka socha.
+I created functions like `setup_file()`, `add_marks()`, `show_records()` and `main()`. Isse code simple aur organized raha.
+I decided to use a text file named `student_marks.txt` to store student names and their marks permanently. I used `os.path.exists()` to check whether the file already exists or not. If it does not exist, the program creates it and stores some initial student records.
+I planned to use a `while` loop with three menu options so that the user can display records, add new marks or exit the program.
+For adding student records, I used `input()` to accept the student's name and marks. I also used `strip()`, `isdigit()` and `int()` to validate the input and convert marks into an integer.
+For storing new records, I used append mode (`"a"`) so that previous student records are not deleted.
+To display records, I used read mode (`"r"`) and `readlines()` to read all student records. I used `split(",")` to separate student names and marks.
+I also used a `for` loop to display all student records and calculate the total marks, number of students and class average. For displaying the average up to two decimal places, I used `format(average, ".2f")`.
+Finally, I tested all menu options to make sure that records are stored correctly, displayed properly and the class average is calculated accurately.
+
+### Errors I Made While Writing the Code
+
+Initially, I needed to make sure that the student marks file was created only when it did not already exist, so I used `os.path.exists()` to avoid overwriting previous records.
+I also needed to validate student input, so I added conditions to check whether the name is empty and whether marks contain valid numeric input.
+I added another condition to make sure that marks remain between 0 and 100. This helped prevent invalid marks from being stored.
+While displaying records, I used `split(",")` to separate the name and marks, and added conditions to handle empty or incorrectly formatted lines.
+I also had to calculate the class average correctly, so I maintained separate variables for `total_marks` and `count` and divided the total marks by the number of students.
+Finally, I checked the indentation, file handling and menu conditions by testing different inputs and all three options to make sure the program works correctly.
