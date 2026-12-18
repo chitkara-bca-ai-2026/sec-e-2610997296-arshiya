@@ -1,0 +1,12 @@
+### My Thinking Process
+
+First, I understood that this part of the program was about calculating the salary summary and adding a bonus column to the employee DataFrame.
+I used Pandas functions like `mean()`, `max()` and `min()` to calculate the average, highest and lowest salary of employees. Isse mujhe employee salaries ka overall summary samajhne mein help mili.
+After that, I created a new column named `Bonus` in the DataFrame. I used a calculation based on the employee's salary to assign the bonus amount.
+Finally, I displayed the updated DataFrame to check whether the bonus column was added correctly and the salary summary values were calculated properly.
+
+### Errors I Made While Writing the Code
+
+I initially forgot that a new column can be added directly to an existing DataFrame. I solved this by assigning the calculated bonus values to `df["Bonus"]`.
+I also needed to make sure that the bonus calculation was applied to every employee. I corrected this by using a DataFrame-based calculation instead of calculating each employee's bonus separately.
+Finally, I checked the output to make sure the salary summary and new bonus column were displayed correctly.

@@ -1,0 +1,16 @@
+### My Thinking Process
+
+First, I understood that the program was designed to read a sales dataset from a CSV file and filter the records based on the amount and city.
+I imported the Pandas library using `import pandas as pd`. Then, I used `pd.read_csv()` to load the `sales_data.csv` file into a DataFrame named `df`.
+After loading the dataset, I used `shape` to check the number of rows and columns and `head()` to display the first five records. This helped me understand the structure of the dataset.
+Next, I asked the user to enter a minimum amount and converted the input into a float using `float()`. I used conditional filtering with `df[df["Amount"] >= min_amt]` to display only those sales records whose amount was greater than or equal to the entered amount.
+I also used `len()` to check whether matching records were available. If records were found, the program displayed them along with their count. Otherwise, it displayed a message saying that no matching rows were found.
+Finally, I created a combined filter using the city entered by the user and the minimum amount. Iske liye maine `&` operator ka use kiya, jisse dono conditions simultaneously check hoti hain. The program then displays only those records that match both conditions.
+
+### Errors I Made While Writing the Code
+
+Initially, I forgot to convert the minimum amount input into a numeric value. I corrected this by using `float()` so that the amount could be compared correctly
+I initially found it confusing to apply a filter using a condition on a DataFrame column. I solved this by using Boolean indexing with `df[df["Amount"] >= min_amt]`.
+While applying both city and amount conditions, I initially needed to understand how to combine multiple conditions. I corrected this by using the `&` operator and placing each condition inside separate parentheses.
+I also needed to handle situations where no records matched the given conditions. I solved this by using `len()` with an `if-else` statement to display an appropriate message.
+Finally, I checked the CSV file path and column names to make sure the dataset was loaded correctly and the filters worked as expected.
